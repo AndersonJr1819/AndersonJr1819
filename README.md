@@ -43,7 +43,6 @@ Atualmente estudando:
 <br>
 <br>
 
-<img src="https://img.shields.io/badge/-Inteligência%20Artificial-6C63FF?style=for-the-badge&logo=google&logoColor=white">&nbsp;
 <img src="https://img.shields.io/badge/-Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white">&nbsp;
 
 <br>
