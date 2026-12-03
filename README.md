@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&section=header"/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com/?color=6C63FF&size=30&vCenter=true&width=1000&lines=Olá,+eu+sou+Anderson+Ferreira;Estudante+de+Programação;Futuro+Desenvolvedor+Front-End;Explorando+o+universo+da+Inteligência+Artificial;Seja+Bem-Vindo+ao+meu+perfil!"/>
+<img src="https://readme-typing-svg.herokuapp.com/?color=6C63FF&size=30&vCenter=true&width=1000&lines=Olá,+eu+sou+Anderson+Ferreira;Estudante+de+Programação;Futuro+Desenvolvedor+Full-stack;Explorando+o+universo+da+Inteligência+Artificial;Seja+Bem-Vindo+ao+meu+perfil!"/>
 </a>
 
 <br>
